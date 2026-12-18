@@ -1,0 +1,11 @@
+node_modules/
+vendor/
+.env
+.env.*
+!.env.example
+dist/
+.vite/
+.phpunit.cache/
+.DS_Store
+Thumbs.db
+.idea/
